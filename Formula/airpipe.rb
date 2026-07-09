@@ -5,6 +5,11 @@ class Airpipe < Formula
   sha256 "e02f852e4fec7e69c63721e407a55e8ea55fae429c20f1a989db4f5d7de164d5"
   license "MIT"
 
+  livecheck do
+    url "https://github.com/Sanyam-G/Airpipe"
+    strategy :github_latest
+  end
+
   depends_on "go" => :build
 
   def install
