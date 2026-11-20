@@ -1,8 +1,8 @@
 class Airpipe < Formula
   desc "Encrypted file transfer between devices via QR code"
   homepage "https://airpipe.sanyamgarg.com"
-  url "https://github.com/Sanyam-G/Airpipe/archive/refs/tags/v5.0.0.tar.gz"
-  sha256 "07a2b092271defc57bf1bdaf44da90e2212f4a4aa2797987f3c6179be8d041ea"
+  url "https://github.com/Sanyam-G/Airpipe/archive/refs/tags/v5.1.0.tar.gz"
+  sha256 "0d7e7d7537f69189c712ce570f8d09432e16da7c6bfb32fc00d4b5a98adfa362"
   license "MIT"
 
   livecheck do
